@@ -4,7 +4,7 @@ import React, { useState } from "react";
 const testimonials = [
   {
     quote:
-      "Pedro is one of the most talented engineers I've worked with. His attention to detail and ability to translate complex requirements into elegant solutions is remarkable.",
+      "Nitish has an incredible eye for detail. His mastery of Tailwind CSS allowed us to transform complex designs into fluid, responsive interfaces in record time. A truly talented Frontend Developer.",
     author: "Sarah Chen",
     role: "CTO, Tech Innovators Inc.",
     avatar:
@@ -12,7 +12,7 @@ const testimonials = [
   },
   {
     quote:
-      "Working with Pedro was a game-changer for our project. He delivered ahead of schedule with code quality that set a new standard for our team.",
+      "Working with Nitish was a breeze. He doesn't just write code, he builds scalable components. His deep understanding of React hooks and state management significantly optimized our application's performance.",
     author: "Michael Rodriguez",
     role: "Product Manager, Digital Solutions",
     avatar:
@@ -20,7 +20,7 @@ const testimonials = [
   },
   {
     quote:
-      "Pedro's expertise in React and TypeScript helped us rebuild our entire frontend in record time. His architectural decisions continue to pay dividends.",
+      "Nitish's expertise in React and JavaScript helped us rebuild our entire frontend in record time. His architectural decisions continue to pay dividends.",
     author: "Emily Watson",
     role: "Engineering Lead, StartUp Labs",
     avatar:
@@ -28,7 +28,7 @@ const testimonials = [
   },
   {
     quote:
-      "Not only is Pedro technically brilliant, but he's also a fantastic communicator and team player. He elevated everyone around him.",
+      "Nitish is a dedicated developer who consistently delivers high-quality work. His ability to tackle complex logic in React while maintaining clean, readable code is what makes him stand out",
     author: "David Kim",
     role: "CEO, Innovation Hub",
     avatar:

@@ -80,14 +80,26 @@ const Hero = () => {
             </div>
             {/* CTAs */}
             <div className=" flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <Button size="lg">
+              <Button
+                size="lg"
+                onClick={() =>
+                  document
+                    .getElementById("contact")
+                    .scrollIntoView({ behavior: "smooth" })
+                }
+              >
                 Contact Me
                 <ArrowRight className=" w-5 h-5" />
               </Button>
-              <AnimatedBorderButton>
-                <Download className=" w-5 h-5" />
-                Download CV
-              </AnimatedBorderButton>
+              <a
+                href="/Nitish_Kumar_Vadla_Resume.pdf"
+                download="Nitish_Kumar_Vadla_Resume.pdf"
+              >
+                <AnimatedBorderButton>
+                  <Download className=" w-5 h-5" />
+                  Download CV
+                </AnimatedBorderButton>
+              </a>
             </div>
             {/* Social Links */}
             <div className=" flex items-center gap-4 animate-fade-in animation-delay-400">
