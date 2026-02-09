@@ -13,6 +13,10 @@ const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
+  const handleClick = () => {
+    document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+  };
+
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
@@ -49,7 +53,14 @@ const Navbar = () => {
         </div>
         {/* CTA Button */}
         <div className=" hidden md:block">
-          <Button size="sm">Contact Me</Button>
+          <Button
+            size="sm"
+            onClick={() => {
+              handleClick();
+            }}
+          >
+            Contact Me
+          </Button>
         </div>
         {/* Mobile-menu button */}
         <button
@@ -74,7 +85,14 @@ const Navbar = () => {
                 {link.label}
               </a>
             ))}
-            <Button onClick={() => setIsMobileMenuOpen(false)}>
+            <Button
+              onClick={() => {
+                setIsMobileMenuOpen(false);
+                {
+                  handleClick();
+                }
+              }}
+            >
               Contact Me
             </Button>
           </div>
